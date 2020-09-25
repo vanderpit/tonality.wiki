@@ -3,7 +3,7 @@ Welcome to the tonality wiki!
 [French]
 Tonality est un outil pour les musiciens de groupe de louange.
 
-Il synthétise dans un format de poche, les chants de louanges les plus chantés dans les églises transcrits en "degrés".
+Il synthétise dans un format de poche, les chants les plus chantés dans les églises transcrits en "degrés".
 
 Le système des degrés permet une lecture simplifié, une transposition rapide des grilles d'accords.
 
