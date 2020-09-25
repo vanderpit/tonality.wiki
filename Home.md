@@ -10,5 +10,6 @@ Le système des degrés permet une lecture simplifié, une transposition rapide 
 La transcription des chants est en cours.
 
 [Screenshots]
+
 <a href="https://imgur.com/w0WKf8a"><img src="https://i.imgur.com/w0WKf8a.png" title="source: imgur.com" /></a>
 <a href="https://imgur.com/f5fCKmZ"><img src="https://i.imgur.com/f5fCKmZ.png" title="source: imgur.com" /></a>
